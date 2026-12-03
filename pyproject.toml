@@ -23,12 +23,12 @@ dependencies = [
     "opencv-python>=4.11.0.86",
     "pupil-apriltags>=1.0.4.post11",
     "pupil-labs-camera",
-    "pupil-labs-neon-recording>=1.0.3",
 ]
 
 [project.optional-dependencies]
 examples = [
     "opencv-python>=4.11.0.86",
+    "pupil-labs-neon-recording>=1.0.3",
     "pupil-labs-realtime-api>=1.6.2",
     "pyside6>=6.9.1",
 ]
